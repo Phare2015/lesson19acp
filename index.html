@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Random Numbers with While Loop</h2>
+<p id="randomNumbers"></p>
+
+<script>
+  let text = "";   // use let keyword
+  let i = 0;       // counter
+
+  // Generate 10 random integers between 1 and 100
+  while (i < 10) {
+    let num = Math.floor(Math.random() * 100) + 1; 
+    text += "Random number " + (i+1) + " : " + num + "<br>";
+    i++;
+  }
+
+  document.getElementById("randomNumbers").innerHTML = text;
+</script>
+</body>
+</html>
